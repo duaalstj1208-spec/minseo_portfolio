@@ -30,26 +30,30 @@
   </header>
 
   <!-- Hero Section -->
-  <section class="hero" id="home">
-    <div class="container">
-      <h1 class="hero-title">
-        <span>나만의 시선으로 세상을 담다.</span>
+ <section class="hero" id="home">
+    <div class="container hero-inner">
+      <p class="hero-kicker">VISUAL &amp; MOTION DESIGNER</p>
+
+      <h1 class="hero-display">
+        <span class="hero-line">나만의 시선으로</span>
+        <span class="hero-line hero-line-accent">세상을 담다.</span>
       </h1>
-      <p class="hero-subtitle">
-        영상을 넘어,<br />
-        새로운 이야기를 만드는 디자이너
-      </p>
-      <a href="#work" class="btn-pill">포트폴리오 보기 &rarr;</a>
+
+      <div class="hero-bottom-row">
+        <p class="hero-subtitle">
+          영상을 넘어,<br />
+          새로운 이야기를 만드는 디자이너
+        </p>
+        
+      </div>
     </div>
   </section>
 
   <!-- Selected Work Section -->
   <section class="work-section" id="work">
     <div class="container">
-      <div class="section-header-line">
-        <span class="section-label">SELECTED WORK</span>
-        <div class="line"></div>
-      </div>
+      <span class="pill-tag">PORTFOLIO</span>
+      
     </div>
 
     <div class="work-band">
@@ -83,62 +87,102 @@
     </div>
   </section>
 
-  <!-- About Me Section -->
+<!-- About Me Section -->
   <section class="about-section" id="about">
     <div class="container">
       <span class="pill-tag">ABOUT ME</span>
 
-      <h2 class="about-title">
-        안녕하세요!<br />
-        <strong>염민서</strong>입니다.
-      </h2>
-      <p class="about-desc">
-        디자인을 통해 새로운 가능성을 탐구하며 생각을 표현하고,<br />
-        새로운 가치를 만들어가는 것을 좋아합니다.
-      </p>
-
-      <div class="about-grid">
-        <div class="about-col">
-          <h3 class="creativity-title">
-            Curiosity<br />
-            Drives creativity
-          </h3>
-          <p class="creativity-desc">
-            새로운 것을 배우고, 다양한 시도를 통해<br />
-            더 창의적인 결과를 만드는 것을 좋아합니다.
+      <div class="about-top-row">
+        <div class="about-intro">
+          <p class="about-kicker">CURIOSITY DRIVES CREATIVITY</p>
+          <h2 class="about-display">
+            안녕하세요,<br />
+            <strong>염민서</strong>입니다.
+          </h2>
+          <p class="about-copy">
+            디자인을 통해 새로운 가능성을 탐구하며 생각을 표현하고,<br />
+            새로운 가치를 만들어가는 것을 좋아합니다.
           </p>
-          <a href="#contact" class="btn-pill btn-sm">더 알아보기 &#8599;</a>
         </div>
 
-        <div class="about-col contact-info-col">
-          <div class="info-block">
-            <h4>Call</h4>
-            <p><a href="tel:010-4726-5197">010-4726-5197</a></p>
-          </div>
-          <div class="info-block">
-            <h4>Email</h4>
-            <p><a href="mailto:alstjakstj1208@naver.com">alstjakstj1208@naver.com</a></p>
+        <div class="about-photo-area">
+          <div class="about-photo-frame">
+            <!-- 준비된 사진 파일 경로를 src에 넣어주세요 -->
+            <img src="images/about-photo.jpg" alt="염민서 프로필 사진" />
           </div>
         </div>
+      </div>
 
-        <div class="about-col">
-          <div class="info-block">
-            <h4>Education</h4>
-            <ul class="edu-list">
-              <li>우송대학교 물리치료학과 휴학(26.07~)</li>
-              <li>부천그린컴퓨터학원<br />멀티미디어콘텐츠제작 전문가 과정</li>
-            </ul>
+      <div class="about-box-grid">
+        <!-- Mindset Box -->
+        <article class="about-box">
+          <div class="about-box-top">
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6" />
+                <path d="M10 22h4" />
+                <path d="M12 2a7 7 0 0 0-4 12.7c.7.5 1.2 1.2 1.4 2h5.2c.2-.8.7-1.5 1.4-2A7 7 0 0 0 12 2z" />
+              </svg>
+            </span>
+            <h3>MINDSET</h3>
           </div>
-          <div class="info-block skills-block">
-            <h4>MY SKILLS</h4>
-            <div class="skills-grid">
-              <span>PHOTOSHOP</span>
-              <span>AFTER EFFECT</span>
-              <span>PREMIERE PRO</span>
-              <span>ILLUSTRATOR</span>
-            </div>
+          <p class="about-box-text">
+            새로운 것을 배우고, 다양한 시도를 통해 더 창의적인 결과를 만드는 것을 좋아합니다.
+          </p>
+        </article>
+
+        <!-- Education Box -->
+        <article class="about-box">
+          <div class="about-box-top">
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10L12 5 2 10l10 5 10-5z" />
+                <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" />
+              </svg>
+            </span>
+            <h3>EDUCATION</h3>
           </div>
-        </div>
+          <ul class="about-box-list">
+            <li>우송대학교 물리치료학과 휴학(26.07~)</li>
+            <li>부천그린컴퓨터학원 멀티미디어콘텐츠제작 전문가 과정</li>
+          </ul>
+        </article>
+
+        <!-- Skills Box -->
+        <article class="about-box">
+          <div class="about-box-top">
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg>
+            </span>
+            <h3>SKILLS</h3>
+          </div>
+          <div class="about-skill-tags">
+            <span>PHOTOSHOP</span>
+            <span>AFTER EFFECT</span>
+            <span>PREMIERE PRO</span>
+            <span>ILLUSTRATOR</span>
+          </div>
+        </article>
+
+        <!-- Contact Box -->
+        <article class="about-box">
+          <div class="about-box-top">
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <h3>DIRECT CONTACT</h3>
+          </div>
+          <div class="about-box-links">
+            <a href="tel:010-4726-5197">010-4726-5197</a>
+            <a href="mailto:alstjakstj1208@naver.com">alstjakstj1208@naver.com</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -148,33 +192,29 @@
     <div class="container">
       <span class="pill-tag pill-white">CONTACT</span>
 
-      <div class="contact-card">
-        <div class="contact-left">
-          <div>
-            <h2 class="contact-title">함께 만들어가요!</h2>
-            <p class="contact-subtitle">
-              새로운 프로젝트를 위한 제안이나 문의는 언제든지 환영입니다!
-            </p>
-          </div>
+      <div class="contact-typo-wrap">
+        <p class="contact-kicker">OPEN FOR OPPORTUNITIES</p>
+        <h2 class="contact-display">
+          LET’S WORK<br />
+          TOGETHER.
+        </h2>
+        <p class="contact-copy">
+          영상과 모션 그래픽으로 새로운 이야기를 만듭니다.<br />
+          프로젝트 제안 및 채용 문의는 아래 연락처로 편하게 연락 주세요.
+        </p>
 
-          <div class="contact-bottom">
-            <button type="button" class="btn-pill btn-sm" id="focusFormBtn">문의하기 &#8599;</button>
-            <div class="contact-meta">
-              <p>alstjakstj1208@naver.com</p>
-              <p>010-4726-5197</p>
-            </div>
-          </div>
-        </div>
+        <div class="contact-direct-list">
+          <a href="mailto:alstjakstj1208@naver.com" class="contact-direct-link">
+            <span class="direct-label">EMAIL</span>
+            <span class="direct-value">alstjakstj1208@naver.com</span>
+            <span class="direct-arrow">&#8599;</span>
+          </a>
 
-        <div class="contact-right">
-          <form class="contact-form" id="contactForm">
-            <div class="form-row">
-              <input type="text" id="nameInput" placeholder="이름" required />
-              <input type="email" id="emailInput" placeholder="이메일" required />
-            </div>
-            <textarea id="messageInput" placeholder="메시지를 입력해주세요!" required></textarea>
-            <button type="submit" class="submit-btn">보내기</button>
-          </form>
+          <a href="tel:010-4726-5197" class="contact-direct-link">
+            <span class="direct-label">PHONE</span>
+            <span class="direct-value">010-4726-5197</span>
+            <span class="direct-arrow">&#8599;</span>
+          </a>
         </div>
       </div>
     </div>
@@ -182,13 +222,156 @@
 
   <!-- Work Detail Modal -->
   <div class="modal" id="workModal" aria-hidden="true">
-    <div class="modal-backdrop" id="modalBackdrop"></div>
-    <div class="modal-content">
-      <button class="modal-close" id="modalClose" aria-label="닫기">&times;</button>
-      <h3 id="modalTitle">작품 제목</h3>
-      <p id="modalDesc">작품 설명</p>
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-content popup-detail">
+    <button class="modal-close" id="modalClose" aria-label="닫기">&times;</button>
+
+    <!-- 1. 상단 영상 중심 영역 -->
+    <div class="popup-video-stage">
+      <div class="video-frame">
+        <video id="modalVideo" controls playsinline poster="images/img_work_thumb01.jpg">
+          <source src="videos/under_armour_film.mp4" type="video/mp4" />
+        </video>
+        <div class="video-overlay-tag">OVERCOME</div>
+      </div>
+
+      <div class="popup-video-header">
+        <div class="popup-title-group">
+          <span class="popup-kicker">BREAK YOUR</span>
+          <h3 id="modalTitle">캐릭터 숏폼 콘텐츠</h3>
+          <p id="modalDesc" class="popup-tagline">
+            3D 캐릭터와 UI 요소를 결합하여 친근한 스토리를 전달하는 콘텐츠입니다.
+          </p>
+        </div>
+
+        <dl class="popup-meta-inline">
+          <div>
+            <dt>PROJECT</dt>
+            <dd>AI를 활용한 브랜드 홍보 프로모션</dd>
+          </div>
+          <div>
+            <dt>TOOLS</dt>
+            <dd>AFTER EFFECT</dd>
+          </div>
+          <div>
+            <dt>PERIOD</dt>
+            <dd>2026.10</dd>
+          </div>
+        </dl>
+      </div>
     </div>
+
+    <!-- BACKGROUND & OBJECTIVE -->
+    <section class="popup-section">
+      <h4 class="popup-heading">BACKGROUND &amp;<br />OBJECTIVE</h4>
+      <div class="popup-body-stack">
+        <div class="popup-block">
+          <h5>BACKGROUND</h5>
+          <ul>
+            <li>최근 스포츠 브랜드 광고는 제품의 기능뿐만 아니라 브랜드가 추구하는 가치와 감정 전달</li>
+            <li>운동선수의 퍼포먼스와 훈련, 자기 발전을 중심으로 브랜드 이미지 전달</li>
+            <li>브랜드 방향성을 역동적인 타이포그래피와 그래픽 모션으로 표현</li>
+          </ul>
+        </div>
+        <div class="popup-block">
+          <h5>OBJECTIVE</h5>
+          <ul>
+            <li>스포츠 의류와 운동장비를 통해 운동선수의 경기력 향상 지향</li>
+            <li>강도 높은 훈련, 신체적 한계에 대한 도전, 자기 극복이라는 주제를 영상으로 표현하기에 적합</li>
+            <li>운동선수의 훈련과 한계 극복 과정을 통해 몰입감과 긴장감 형성</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concept & Message -->
+    <section class="popup-section">
+      <h4 class="popup-heading">Concept &amp;<br />Message</h4>
+      <div class="popup-body-stack">
+        <p>자신의 한계에 도전하고 이를 극복하는 과정을 담은 언더아머 브랜드 모션그래픽 컨셉</p>
+        <p>영상이 진행될수록 화면의 속도와 그래픽의 강도를 높여 도전의 에너지가 극대화되는 과정을 표현하여 끊임없는 도전을 통해 더 나은 자신으로 성장한다는 메세지 전달</p>
+      </div>
+    </section>
+
+    <!-- Font & Typography -->
+    <section class="popup-section">
+      <h4 class="popup-heading">Font &amp;<br />Typography</h4>
+      <div class="popup-body-stack">
+        <div class="popup-two-col">
+          <div>
+            <h5>Main Font</h5>
+            <p><strong>Anton</strong> 굵고 압축된 디스플레이 서체</p>
+            <p class="sub-note">핵심 슬로건, 화면 전체를 채우는 대형 텍스트에 사용. 힘, 강렬함, 시각적 집중</p>
+          </div>
+          <div>
+            <h5>Sub Font</h5>
+            <p><strong>Oswald Bold</strong> 세로비율이 강조된 응축형 서체</p>
+            <p class="sub-note">보조 카피, 짧은 영문 문구, 숫자와 장면별 정보에 사용. 속도감, 긴장감, 정보 전달</p>
+          </div>
+        </div>
+
+        <div>
+          <h5>KR Font</h5>
+          <p><strong>Pretendard Bold</strong> 현대적이고 가독성 높은 한글 고딕</p>
+          <p class="sub-note">한글 카피, 설명 문구, 영상의 보조 텍스트에 사용. 가독성, 명확성, 통일감 전달</p>
+        </div>
+
+        <div class="popup-two-col">
+          <div>
+            <h5>대형 타이포그래피</h5>
+            <p class="sub-note">핵심 단어를 화면 너비보다 크게 배치해 시청자의 시선집중</p>
+          </div>
+          <div>
+            <h5>크기 대비와 레이어링</h5>
+            <p class="sub-note">글자와 선수 이미지를 겹쳐 평면적인 화면에 깊이감 부여</p>
+          </div>
+          <div>
+            <h5>속도감 있는 기울기와 이동</h5>
+            <p class="sub-note">질주와 추진력을 표현</p>
+          </div>
+          <div>
+            <h5>분할 및 글리치 효과</h5>
+            <p class="sub-note">글자를 순간적으로 분리하거나 어긋나게 표현해 긴장감 부여</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 하단 블루 밴드: Color System & Graphic Style -->
+    <section class="popup-bottom-band">
+      <div class="popup-color-col">
+        <h4>Color System</h4>
+        <ul class="color-list">
+          <li>
+            <span class="color-name">BLACK</span>
+            <span class="color-swatch" style="background:#101010;"></span>
+            <span class="color-hex">#101010</span>
+          </li>
+          <li>
+            <span class="color-name">WHITE</span>
+            <span class="color-swatch" style="background:#ffffff;"></span>
+            <span class="color-hex">#FFFFFF</span>
+          </li>
+          <li>
+            <span class="color-name">RED</span>
+            <span class="color-swatch" style="background:#d71920;"></span>
+            <span class="color-hex">#D71920</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="popup-graphic-col">
+        <h4>Graphic Style</h4>
+        <ul class="graphic-list">
+          <li><strong>Shape:</strong> 사선, 직사각형, 굵은선 - 속도와 추진력 표현</li>
+          <li><strong>Image:</strong> 선수의 클로즈업, 실루엣, 역동적인 동작 - 운동의 긴장감과 에너지 전달</li>
+          <li><strong>Texture:</strong> 노이즈, 거친 입자, 미세한 왜곡 - 강인하고 거친 분위기 형성</li>
+          <li><strong>Layout:</strong> 비대칭 배치, 화면 밖으로 잘리는 텍스트 - 역동성과 시각적 긴장감 강화</li>
+        </ul>
+      </div>
+    </section>
   </div>
+</div>
 
   <!-- Toast Notification -->
   <div class="toast" id="toast">메시지가 성공적으로 전송되었습니다!</div>

@@ -1,43 +1,444 @@
 [
   {
-    "id": "work-1",
-    "title": "신호등 모션 그래픽",
-    "description": "일상의 신호를 감각적인 컬러와 모션으로 재해석한 영상 작업입니다.",
-    "badge": "MOTION",
-    "theme": "thumb-1",
-    "image": "images/img_work_thumb05.jpg"
-  },
-  {
-    "id": "work-2",
+  "image":"./images/img_work_thumb01.jpg",
+  "video":"https://www.youtube.com/embed/7xMExTfRmLo?si=Uek838l8Kz9f5LoC",
+  "header": {
+    "kicker": "BREAK YOUR LIMITS",
     "title": "언더아머 브랜드 필름",
-    "description": "강렬한 대비와 역동적인 타이포그래피를 활용한 스포츠 브랜드 영상입니다.",
-    "badge": "BRAND FILM",
-    "theme": "thumb-2",
-    "image": "images/img_work_thumb01.jpg"
-    
+    "tagline": "BECOME STRONGER THAN YESTERDAY.",
+    "visualOverlay": "OVERCOME",
+    "meta": {
+      "project": "AI를 활용한 브랜드 홍보 프로모션",
+      "tools": "AFTER EFFECT",
+      "period": "2026.10"
+    }
   },
-  {
-    "id": "work-3",
-    "title": "캐릭터 숏폼 콘텐츠",
-    "description": "3D 캐릭터와 UI 요소를 결합하여 친근한 스토리를 전달하는 콘텐츠입니다.",
-    "badge": "CONTENTS",
-    "theme": "thumb-3",
-    "image": "images/img_work_thumb02.jpg"
+  "backgroundAndObjective": {
+    "background": [
+      "최근 스포츠 브랜드 광고는 제품의 기능뿐만 아니라 브랜드가 추구하는 가치와 감정 전달",
+      "운동선수의 퍼포먼스와 훈련, 자기 발전을 중심으로 브랜드 이미지 전달",
+      "브랜드 방향성을 역동적인 타이포그래피와 그래픽 모션으로 표현"
+    ],
+    "objective": [
+      "스포츠 의류와 운동장비를 통해 운동선수의 경기력 향상 지향",
+      "강도 높은 훈련, 신체적 한계에 대한 도전, 자기 극복이라는 주제를 영상으로 표현하기에 적합",
+      "운동선수의 훈련과 한계 극복 과정을 통해 몰입감과 긴장감 형성"
+    ]
   },
-  {
-    "id": "work-4",
-    "title": "3D 도로 환경 디자인",
-    "description": "미니멀한 로우폴리 스타일로 제작한 3D 공간 및 애니메이션입니다.",
-    "badge": "3D DESIGN",
-    "theme": "thumb-4",
-    "image": "images/img_work_thumb03.jpg"
+  "conceptAndMessage": [
+    "자신의 한계에 도전하고 이를 극복하는 과정을 담은 언더아머 브랜드 모션그래픽 컨셉",
+    "영상이 진행될수록 화면의 속도와 그래픽의 강도를 높여 도전의 에너지가 극대화되는 과정을 표현하여 끊임없는 도전을 통해 더 나은 자신으로 성장한다는 메세지 전달"
+  ],
+  "fontAndTypography": {
+    "fonts": [
+      {
+        "role": "Main Font",
+        "name": "Anton",
+        "summary": "굵고 압축된 디스플레이 서체",
+        "description": "핵심 슬로건, 화면 전체를 채우는 대형 텍스트에 사용. 힘, 강렬함, 시각적 집중"
+      },
+      {
+        "role": "Sub Font",
+        "name": "Oswald Bold",
+        "summary": "세로비율이 강조된 응축형 서체",
+        "description": "보조 카피, 짧은 영문 문구, 숫자와 장면별 정보에 사용. 속도감, 긴장감, 정보 전달"
+      },
+      {
+        "role": "KR Font",
+        "name": "Pretendard Bold",
+        "summary": "현대적이고 가독성 높은 한글 고딕",
+        "description": "한글 카피, 설명 문구, 영상의 보조 텍스트에 사용. 가독성, 명확성, 통일감 전달"
+      }
+    ],
+    "techniques": [
+      {
+        "title": "대형 타이포그래피",
+        "description": "핵심 단어를 화면 너비보다 크게 배치해 시청자의 시선집중"
+      },
+      {
+        "title": "크기 대비와 레이어링",
+        "description": "글자와 선수 이미지를 겹쳐 평면적인 화면에 깊이감 부여"
+      },
+      {
+        "title": "속도감 있는 기울기와 이동",
+        "description": "질주와 추진력을 표현"
+      },
+      {
+        "title": "분할 및 글리치 효과",
+        "description": "글자를 순간적으로 분리하거나 어긋나게 표현해 긴장감을 부여"
+      }
+    ]
   },
-  {
-    "id": "work-5",
-    "title": "Red 컬러 타이포그래피",
-    "description": "생동감 있는 이미지와 대담한 세리프 폰트가 어우러진 비주얼 아트입니다.",
-    "badge": "VISUAL",
-    "theme": "thumb-5",
-    "image": "images/img_work_thumb04.jpg"
-  }
+  "colorSystem": [
+    {
+      "name": "BLACK",
+      "hex": "#101010"
+    },
+    {
+      "name": "WHITE",
+      "hex": "#FFFFFF"
+    },
+    {
+      "name": "RED",
+      "hex": "#D71920"
+    }
+  ],
+  "graphicStyle": [
+    {
+      "category": "Shape",
+      "description": "사선, 직사각형, 굵은선 - 속도와 추진력 표현"
+    },
+    {
+      "category": "Image",
+      "description": "선수의 클로즈업, 실루엣, 역동적인 동작 - 운동의 긴장감과 에너지 전달"
+    },
+    {
+      "category": "Texture",
+      "description": "노이즈, 거친 입자, 미세한 왜곡 - 강인하고 거친 분위기 형성"
+    },
+    {
+      "category": "Layout",
+      "description": "비대칭 배치, 화면 밖으로 잘리는 텍스트 - 역동성과 시각적 긴장감 강화"
+    }
+  ]
+},
+{
+  "image":"./images/img_work_thumb02.jpg",
+  "video":"https://www.youtube.com/embed/yqgL2kvQRDA?si=4wiL0Ct0-NW1jD0R",
+  "header": {
+    "kicker": "우리 동네의",
+    "title": "모든 연결, 당근",
+    "tagline": "A NEW DAY IN YOUR NEIGHBORHOOD.",
+    "meta": {
+      "project": "당근 서비스 인포그래픽 영상",
+      "tools": "AFTER EFFECT · AI IMAGE",
+      "period": "2026.11"
+    }
+  },
+  "backgroundAndObjective": {
+    "background": [
+      "당근은 중고거래를 넘어 동네 알바, 동네 모임, 이사와 부동산 등 일상 속 다양한 서비스를 연결하는 지역 기반 플랫폼입니다.",
+      "다양한 서비스를 친근하고 직관적인 인포그래픽 영상으로 소개하고자 했습니다."
+    ],
+    "objective": [
+      "당근의 다양한 동네 서비스를 한눈에 전달하고, 친근한 캐릭터와 모션 그래픽을 통해 브랜드의 접근성과 서비스 이해도를 높이는 것을 목표로 합니다."
+    ]
+  },
+  "conceptAndMessage": [
+    "'우리 동네에서 시작되는 새로운 일상'을 핵심 메시지로, 중고거래부터 동네 알바와 모임, 이사와 생활 서비스까지 이웃을 연결하는 당근의 역할을 밝고 경쾌한 그래픽으로 표현했습니다.",
+    "둥근 형태와 친근한 캐릭터, 빠른 장면 전환으로 따뜻한 동네 분위기를 전달합니다."
+  ],
+  "fontAndTypography": {
+    "fonts": [
+      {
+        "role": "Main Font",
+        "description": "당근의 주요 서비스 키워드를 강조하는 둥근 고딕 서체"
+      },
+      {
+        "role": "Sub Font",
+        "description": "부가적인 정보와 설명을 위한 깔끔한 산세리프 서체"
+      },
+      {
+        "role": "KR Font",
+        "description": "친근하고 가독성 높은 한글 서체로 메시지 전달력 강화"
+      }
+    ],
+    "techniques": [
+      {
+        "title": "Typography Style",
+        "description": "말풍선, 카드형 텍스트 등 다양한 형태의 텍스트로 구성"
+      }
+    ]
+  },
+  "colorSystem": [
+    {
+      "name": "ORANGE",
+      "hex": "#F36F21"
+    },
+    {
+      "name": "CREAM",
+      "hex": "#FFF4E8"
+    },
+    {
+      "name": "MINT",
+      "hex": "#A8E8B5"
+    },
+    {
+      "name": "SKY BLUE",
+      "hex": "#8CCAF4"
+    }
+  ],
+  "graphicStyle": [
+    {
+      "category": "Shape",
+      "description": "둥근 말풍선과 알약형 카드, 부드러운 곡선"
+    },
+    {
+      "category": "Image",
+      "description": "당근 캐릭터와 동네 생활 서비스 장면"
+    },
+    {
+      "category": "Texture",
+      "description": "부드러운 3D 오브젝트와 따뜻한 일러스트 질감"
+    },
+    {
+      "category": "Layout",
+      "description": "카드형 정보 배치와 장면별 빠른 전환"
+    }
+  ]
+},
+{
+  "image":"./images/img_work_thumb05.jpg",
+  "video":"https://www.youtube.com/embed/2n0f5JZo_nQ?si=jsfihbOye8oqZJVF",
+  "header": {
+    "kicker": "KINETIC TYPOGRAPHY",
+    "title": "움직이는 글자 타이포그래피",
+    "tagline": "MOVING LETTERS & COLOR EXPRESSION.",
+    "meta": {
+      "project": "움직이는 글자를 활용한 타이포그래피 영상",
+      "tools": "AFTER EFFECT",
+      "period": "2026.09"
+    }
+  },
+  "backgroundAndObjective": {
+    "background": [
+      "글자 자체를 하나의 시각적인 그래픽 요소로 활용",
+      "다양한 문장과 단어를 움직임으로 표현",
+      "색상과 배경 그래픽을 활용한 타이포그래피 구성"
+    ],
+    "objective": [
+      "글자의 움직임을 통해 메시지 전달력 강화",
+      "크기와 위치 변화를 통한 시각적 집중 유도",
+      "움직임과 색상의 조화로 생동감 있는 영상 제작"
+    ]
+  },
+  "conceptAndMessage": [
+    "일상적인 문장과 단어에 움직임을 더해 글자의 개성과 감정을 표현하는 키네틱 타이포그래피 컨셉",
+    "하늘과 구름, 파스텔톤 배경을 활용하고 글자의 크기와 움직임을 변화시켜 문장의 분위기를 시각적으로 전달"
+  ],
+  "fontAndTypography": {
+    "fonts": [
+      {
+        "role": "Main Font",
+        "description": "가독성이 높은 한글 서체, 둥글고 부드러운 형태의 글자, 강조 단어에 큰 크기와 굵기 적용"
+      }
+    ],
+    "techniques": [
+      {
+        "title": "Typography Style",
+        "description": "글자의 크기와 위치 변화, 글자별 등장 및 전환 효과, 움직임을 활용한 리듬감 표현"
+      }
+    ]
+  },
+  "colorSystem": [
+    {
+      "name": "SKY BLUE",
+      "hex": "#78E9E5"
+    },
+    {
+      "name": "YELLOW",
+      "hex": "#F3E95B"
+    },
+    {
+      "name": "MINT",
+      "hex": "#A1F2B1"
+    },
+    {
+      "name": "PURPLE",
+      "hex": "#5839D6"
+    },
+    {
+      "name": "WHITE",
+      "hex": "#FFFFFF"
+    }
+  ],
+  "graphicStyle": [
+    {
+      "category": "Shape",
+      "description": "구름과 단순한 도형을 활용한 그래픽"
+    },
+    {
+      "category": "Image",
+      "description": "하늘과 구름을 활용한 배경 구성"
+    },
+    {
+      "category": "Texture",
+      "description": "부드럽고 깔끔한 플랫 그래픽 스타일"
+    },
+    {
+      "category": "Layout",
+      "description": "중앙 타이포그래피 배치와 배경색 전환을 통한 화면 구성"
+    }
+  ]
+},
+{
+ "image":"./images/img_work_thumb03.jpg",
+  "video":"https://www.youtube.com/embed/IRBikACcYYc?si=NKiLAuIJnNMHuDWs",
+  "header": {
+    "kicker": "3D ENVIRONMENT & MOTION",
+    "title": "버스 정류장과 마을",
+    "tagline": "BUS STOP & VILLAGE 3D GRAPHIC.",
+    "meta": {
+      "project": "버스 정류장과 마을을 표현한 3D 그래픽 영상",
+      "tools": "BLENDER",
+      "period": "2026.11"
+    }
+  },
+  "backgroundAndObjective": {
+    "background": [
+      "일상적인 버스 정류장과 도로 공간을 3D로 구현",
+      "다양한 오브젝트를 활용한 입체적인 환경 구성",
+      "단순화된 형태와 색상을 활용한 3D 그래픽 제작"
+    ],
+    "objective": [
+      "3D 모델링을 통한 공간과 오브젝트 구현",
+      "카메라 시점을 활용한 공간감 표현",
+      "색상과 조명을 활용한 아기자기한 분위기 연출"
+    ]
+  },
+  "conceptAndMessage": [
+    "버스가 이동하는 작은 마을과 정류장을 입체적인 공간으로 표현한 3D 그래픽 컨셉",
+    "도로와 버스, 정류장, 나무 등의 오브젝트를 배치하고 카메라 시점을 변화시켜 작은 마을의 풍경을 생동감 있게 전달"
+  ],
+  "fontAndTypography": {
+    "fonts": [
+      {
+        "role": "Main Font",
+        "description": "깔끔하고 가독성 높은 산세리프 서체, 정류장 안내 문구와 숫자 중심의 구성"
+      }
+    ],
+    "techniques": [
+      {
+        "title": "Typography Style",
+        "description": "정류장 안내판에 숫자 12 배치, 흰색 텍스트를 활용한 명확한 정보 전달, 공간과 어우러지는 간결한 타이포그래피"
+      }
+    ]
+  },
+  "colorSystem": [
+    {
+      "name": "GREEN",
+      "hex": "#85B75B"
+    },
+    {
+      "name": "BLUE",
+      "hex": "#39A9D6"
+    },
+    {
+      "name": "PURPLE",
+      "hex": "#B78BD8"
+    },
+    {
+      "name": "GRAY",
+      "hex": "#686873"
+    },
+    {
+      "name": "WHITE",
+      "hex": "#FFFFFF"
+    }
+  ],
+  "graphicStyle": [
+    {
+      "category": "Shape",
+      "description": "단순한 형태의 3D 오브젝트와 기하학적 구조"
+    },
+    {
+      "category": "Image",
+      "description": "버스, 도로, 정류장, 나무 등의 3D 모델링"
+    },
+    {
+      "category": "Texture",
+      "description": "매끄럽고 단순한 재질을 활용한 로우폴리 스타일"
+    },
+    {
+      "category": "Layout",
+      "description": "도로를 중심으로 한 공간 배치와 카메라 시점 변화"
+    }
+  ]
+},
+{
+  "image":"./images/img_work_thumb04.jpg",
+  "video":"https://www.youtube.com/embed/ouMXRhFKIkQ?si=D7kDDguzWEzmygnL",
+  "header": {
+    "kicker": "COLOR IN TYPE",
+    "title": "2D GRAPHIC",
+    "tagline": "IMAGE & COLOR EXPRESSION.",
+    "visualOverlay": "Red",
+    "meta": {
+      "project": "색상과 이미지를 활용한 2D 그래픽 영상",
+      "tools": "AFTER EFFECT",
+      "period": "2026.09"
+    }
+  },
+  "backgroundAndObjective": {
+    "background": [
+      "색상이 가진 시각적 특징을 음식 이미지와 연결해 표현한 그래픽 작업",
+      "Red, Yellow, Brown 등 색상별 이미지를 활용해 화면 구성"
+    ],
+    "objective": [
+      "글자와 이미지의 조합으로 색상의 특징을 직관적으로 전달",
+      "색상 대비와 이미지 마스킹을 통해 시각적 흥미 유도"
+    ]
+  },
+  "conceptAndMessage": [
+    "색상과 음식 이미지를 연결해 색상의 분위기를 시각적으로 표현하는 2D 그래픽 컨셉",
+    "사진이 글자 안에 자연스럽게 어우러지도록 구성해 이미지와 타이포그래피의 조화를 전달"
+  ],
+  "fontAndTypography": {
+    "fonts": [
+      {
+        "role": "Main Font",
+        "description": "굵고 선명한 영문 산세리프 서체"
+      },
+      {
+        "role": "Sub Font",
+        "description": "간결한 보조 텍스트"
+      }
+    ],
+    "techniques": [
+      {
+        "title": "Typography Style",
+        "description": "글자 내부 이미지 마스킹, 크기 대비, 중앙 배치"
+      }
+    ]
+  },
+  "colorSystem": [
+    {
+      "name": "PINK",
+      "hex": "#F2B5C0"
+    },
+    {
+      "name": "YELLOW",
+      "hex": "#F2D45C"
+    },
+    {
+      "name": "BEIGE",
+      "hex": "#D8BE91"
+    },
+    {
+      "name": "LIGHT GREEN",
+      "hex": "#D9F6B5"
+    }
+  ],
+  "graphicStyle": [
+    {
+      "category": "Shape",
+      "description": "단순한 직사각형 프레임과 타이포그래피"
+    },
+    {
+      "category": "Image",
+      "description": "딸기, 망고, 빵 등 음식 사진"
+    },
+    {
+      "category": "Texture",
+      "description": "실제 음식 사진의 질감과 색감"
+    },
+    {
+      "category": "Layout",
+      "description": "색상별 배경과 이미지 전환"
+    }
+  ]
+}
+
+
+
 ]
