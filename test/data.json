@@ -1,0 +1,16 @@
+[
+  {
+    "id": "work-01",
+    "title": "영상제목 01",
+    "image": "images/work-01.jpg",
+    "category": "MOTION",
+    "description": "첫 번째 영상 작품에 대한 설명입니다."
+  },
+  {
+    "id": "work-02",
+    "title": "영상제목 02",
+    "image": "images/work-02.jpg",
+    "category": "MOTION",
+    "description": "첫 번째 영상 작품에 대한 설명입니다."
+  }
+]
