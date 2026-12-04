@@ -1,0 +1,43 @@
+[
+  {
+    "id": "work-1",
+    "title": "신호등 모션 그래픽",
+    "description": "일상의 신호를 감각적인 컬러와 모션으로 재해석한 영상 작업입니다.",
+    "badge": "MOTION",
+    "theme": "thumb-1",
+    "image": "images/img_work_thumb05.jpg"
+  },
+  {
+    "id": "work-2",
+    "title": "언더아머 브랜드 필름",
+    "description": "강렬한 대비와 역동적인 타이포그래피를 활용한 스포츠 브랜드 영상입니다.",
+    "badge": "BRAND FILM",
+    "theme": "thumb-2",
+    "image": "images/img_work_thumb01.jpg"
+    
+  },
+  {
+    "id": "work-3",
+    "title": "캐릭터 숏폼 콘텐츠",
+    "description": "3D 캐릭터와 UI 요소를 결합하여 친근한 스토리를 전달하는 콘텐츠입니다.",
+    "badge": "CONTENTS",
+    "theme": "thumb-3",
+    "image": "images/img_work_thumb02.jpg"
+  },
+  {
+    "id": "work-4",
+    "title": "3D 도로 환경 디자인",
+    "description": "미니멀한 로우폴리 스타일로 제작한 3D 공간 및 애니메이션입니다.",
+    "badge": "3D DESIGN",
+    "theme": "thumb-4",
+    "image": "images/img_work_thumb03.jpg"
+  },
+  {
+    "id": "work-5",
+    "title": "Red 컬러 타이포그래피",
+    "description": "생동감 있는 이미지와 대담한 세리프 폰트가 어우러진 비주얼 아트입니다.",
+    "badge": "VISUAL",
+    "theme": "thumb-5",
+    "image": "images/img_work_thumb04.jpg"
+  }
+]
